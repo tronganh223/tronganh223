@@ -7,3 +7,13 @@
 <p align="center">
 Web3 Builder • Smart Contracts • DeFi • Onchain Games
 </p>
+## 🚀 Featured Projects
+
+- 🪙 AMM DEX Smart Contract  
+- 🎮 Onchain Mini Games  
+- 🗳 DAO Voting System  
+- 💰 Staking Protocol  
+
+---
+
+⭐ Always building and experimenting in Web3
